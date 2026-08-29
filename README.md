@@ -1,6 +1,13 @@
 # EXPERIMENT-06-CONFIGURING-INDOOR-GATEWAY-FOR-LORAWAN
 
 ## Aim: 
+Date: 29/08/2026
+
+Name: R.Chithra
+
+Reg No: 2122225220019
+
+Dept: B.Tech.IT
 
 To  configure  Dragino LPS8 Indoor LoRaWAN gateway for things  network .
 
@@ -119,6 +126,18 @@ The frequency band is allocated now. Now we need to get the Gateway ID. To get t
 
 
 ## OUTPUT 
+<img width="601" height="655" alt="image" src="https://github.com/user-attachments/assets/2c75d5ef-3c1c-4fd5-a934-6bc87c1f4369" />
+<img width="815" height="437" alt="image" src="https://github.com/user-attachments/assets/2548f021-fe16-4e52-a2fd-910565380083" />
+<img width="815" height="427" alt="image" src="https://github.com/user-attachments/assets/a1a70f36-c315-4057-87cd-e5a286fc6a1c" />
+<img width="811" height="432" alt="image" src="https://github.com/user-attachments/assets/95fdaf2b-96ff-4b10-b03f-9fa3c8f6474f" />
+<img width="813" height="427" alt="image" src="https://github.com/user-attachments/assets/91dc1054-a86e-446a-bb4c-16479c0b384a" />
+<img width="807" height="432" alt="image" src="https://github.com/user-attachments/assets/e82b5f4e-c814-4a31-b376-6fe98f19bef1" />
+<img width="1919" height="1079" alt="Screenshot 2026-08-21 161540" src="https://github.com/user-attachments/assets/df89e317-fa3f-41c9-83e8-03072657309c" />
+
+
+
+
+
 
 
 
