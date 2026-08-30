@@ -119,6 +119,17 @@ The frequency band is allocated now. Now we need to get the Gateway ID. To get t
 
 
 ## OUTPUT 
+<img width="1909" height="1079" alt="image" src="https://github.com/user-attachments/assets/379d7f80-fbf7-485a-a3c5-92b3402d703d" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/305f225a-b94c-4f18-9df6-146845dcca5c" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/698bfcac-3f93-4236-be5e-d2fec91cd6a3" />
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/8ec4ed99-b870-4bc5-9597-c13188951c9a" />
+
+
+
+
 
 
 
