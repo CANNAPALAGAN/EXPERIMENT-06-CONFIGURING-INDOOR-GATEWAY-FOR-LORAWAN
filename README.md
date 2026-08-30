@@ -1,4 +1,11 @@
 # EXPERIMENT-06-CONFIGURING-INDOOR-GATEWAY-FOR-LORAWAN
+Date: 29/08/26
+
+Name: R.Chithra
+
+Roll no: 212225220019
+
+Department: B.tech IT
 
 ## Aim: 
 
@@ -119,6 +126,15 @@ The frequency band is allocated now. Now we need to get the Gateway ID. To get t
 
 
 ## OUTPUT 
+<img width="652" height="732" alt="image" src="https://github.com/user-attachments/assets/5261feb2-1a7f-4842-ab8a-d0b22e0b8d1e" />
+<img width="802" height="541" alt="image" src="https://github.com/user-attachments/assets/9045ac02-5478-462e-89f8-34a834d1fefc" />
+<img width="808" height="402" alt="image" src="https://github.com/user-attachments/assets/f6b69189-c79a-49dd-b031-a8107b446ad2" />
+<img width="806" height="405" alt="image" src="https://github.com/user-attachments/assets/e169a9dc-e767-4f19-98ef-8009966c0ccd" />
+<img width="806" height="397" alt="image" src="https://github.com/user-attachments/assets/6554a880-b7ac-4ef6-8c79-5e477f066192" />
+<img width="797" height="412" alt="image" src="https://github.com/user-attachments/assets/9433ff25-85c1-40ef-b13e-6cb7bf0e65ff" />
+<img width="1919" height="1079" alt="Screenshot 2026-08-21 161540" src="https://github.com/user-attachments/assets/1065762f-ac57-4b55-9431-a82e2f3dd4cf" />
+
+
 
 
 
